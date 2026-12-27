@@ -13,7 +13,7 @@
     {
       "binding": "DB",
       "database_name": "wxpusher-parking",
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      "database_id": "957153f0-2eda-4535-bf19-95f814e4d5ba",
       "migrations_dir": "migrations"
     }
   ],
